@@ -20,7 +20,7 @@
     "pg": "^8.13.1"
   },
   "devDependencies": {
-    "eslint": "^10.14.0",
+    "eslint": "^10.16.0",
     "globals": "^17.14.0"
   }
 }
